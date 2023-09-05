@@ -4,7 +4,7 @@ This page is a collection of frequently asked questions from WW3 users and devel
 
 General:
 
-* [How to cite WAVEWATCH III®](https://github.com/erdc/WW3/wiki/FAQs-page#how-to-cite-wavewatch-iii)
+* [How to cite WAVEWATCH III®](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-cite-wavewatch-iii)
 * [CFL condition](https://github.com/erdc/WW3/wiki/FAQs-page#CFL-condition)
 * [Executing heavy serial jobs](https://github.com/erdc/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)
 
