@@ -5,21 +5,21 @@ This page is a collection of frequently asked questions from WW3 users and devel
 General:
 
 * [How to cite WAVEWATCH III®](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-cite-wavewatch-iii)
-* [CFL condition](https://github.com/erdc/WW3/wiki/FAQs-page#CFL-condition)
-* [Executing heavy serial jobs](https://github.com/erdc/WW3/wiki/FAQs-page#executing-heavy-serial-jobs)
+* [CFL condition](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#CFL-condition)
+* [Executing heavy serial jobs](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#executing-heavy-serial-jobs)
 
 Develop Branch (CMAKE build):
 
-* [How to avoid common cmake error with Intel IMPI 2018.1.163?](https://github.com/erdc/WW3/wiki/FAQs-page#how-to-avoid-common-cmake-error-with-intel-impi-20181163)
+* [How to avoid common cmake error with Intel IMPI 2018.1.163?](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-avoid-common-cmake-error-with-intel-impi-20181163)
 Main Branch/Public Release (GNU Make build):
-* [How to debug error messages?](https://github.com/erdc/WW3/wiki/FAQs-page#how-to-debug-error-messages)
-* [How to install netcdf](https://github.com/erdc/WW3/wiki/FAQs-page#how-to-install-netcdf)
-* [How to install Metis/Parmetis](https://github.com/erdc/WW3/wiki/FAQs-page#how-to-install-Metis-and-Parmetis)
-* [How to install SCOTCH](https://github.com/erdc/WW3/wiki/FAQs-page#how-to-install-SCOTCH)
-* [How to compile with PDLIB](https://github.com/erdc/WW3/wiki/FAQs-page#how-to-compile-WW3-with-PDLIB)
-* [For MACOSX with gfortran](https://github.com/erdc/WW3/wiki/FAQs-page#For-MACOSX-with-gfortran)
-* [How to compile WW3 using NOAA hpc-stack](https://github.com/erdc/WW3/wiki/FAQs-page#How-to-compile-WW3-using-NOAA-hpc-stack)
-* [ww3_grib compilation](https://github.com/erdc/WW3/wiki/FAQs-page#ww3_grib-compilation)
+* [How to debug error messages?](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-debug-error-messages)
+* [How to install netcdf](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-install-netcdf)
+* [How to install Metis/Parmetis](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-install-Metis-and-Parmetis)
+* [How to install SCOTCH](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-install-SCOTCH)
+* [How to compile with PDLIB](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-compile-WW3-with-PDLIB)
+* [For MACOSX with gfortran](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#For-MACOSX-with-gfortran)
+* [How to compile WW3 using NOAA hpc-stack](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#How-to-compile-WW3-using-NOAA-hpc-stack)
+* [ww3_grib compilation](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#ww3_grib-compilation)
 
 # How to cite WAVEWATCH III®
 
@@ -222,7 +222,7 @@ After a successful install the files `libptscotch.a `and `libscotch.a` among oth
 
 `export SCOTCH_PATH=$SCOTCH_INSTALL`
 # How to compile WW3 with PDLIB
-1. Compile metis and parmetis libraries following [link](https://github.com/erdc/WW3/wiki/FAQs-page#how-to-install-Metis/Parmetis).
+1. Compile metis and parmetis libraries following [link](https://github.com/erdc/WW3/wiki/FAQs%E2%80%90page#how-to-install-Metis/Parmetis).
 2. Set the path to `METIS_PATH` in the environment.
 3. Compile all the required serial executable without PDLIB in the switch:
 `cd WW3/model/bin`
