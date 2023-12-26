@@ -178,30 +178,19 @@ Follow these instructions to download the [Parmetis-4.3.0 tarball](https://launc
 `# Build: Metis`
 
 `cd metis`
-
 `make config cc=mpiicc                \`
-
             `cxx=mpiicc               \`
-
             `prefix=$PARMETIS_INSTALL |& tee metis-make-config.out`
-
 `make VERBOSE=1                       |& tee metis-make.out`
-
 `make install`
-
 
 `# Build: ParMetis`
 
 `cd ..`
-
 `make config cc=mpiicc                \`
-
             `cxx=mpiicc               \`
-
             `prefix=$PARMETIS_INSTALL |& tee parmetis-make-config.out`
-
 `make VERBOSE=1                       |& tee parmetis-make.out`
-
 `make install`
 
 After a successful install the files libmetis.a libparmetis.a, will be located at $PARMETIS_INSTALL/lib. To reference Metis/Parmetis from a bash script use
@@ -230,6 +219,27 @@ A recent version GNU is needed for part of the SCOTCH build, even if your Fortra
       `-DCMAKE_BUILD_TYPE=Release ..             |& tee cmake.out`
 `make  VERBOSE=1                                 |& tee make.out`
 `make  install`
+
+i.e.
+
+
+` module purge`
+  `module load cmake/3.20.1`
+   `module load intel`
+  `module load impi`
+  `module load gnu`
+
+ `mkdir build`
+ `cd build`
+
+`cmake VERBOSE=1 -DCMAKE_Fortran_COMPILER=ifort -DCMAKE_C_COMPILER=icc -DCMAKE_INSTALL_PREFIX=<path to scotch>/install  -DTHREADS=OFF -DCMAKE_BUILD_TYPE=Release .. | & tee cmake.out-rr`
+
+`make VERBOSE=1 | & tee make.out-rr`
+`make install`
+`make scotch`
+`make ptscotch`
+
+
 SCOTCH has the ability to make use of [pthreads](https://man7.org/linux/man-pages/man7/pthreads.7.html) which are set to` "ON" `by default. If this functionality is not desired, the options to turn off threads (`-DTHREADS="OFF"`) and MPI multiple threads (`-DMPI_THREAD_MULTIPLE="OFF"`), can be added to the SCOTCH cmake build command above.
 
 After a successful install the files `libptscotch.a `and `libscotch.a` among others, will be located at `$SCOTCH_INSTALL/lib`. To reference SCOTCH from a bash script use
