@@ -176,20 +176,34 @@ Follow these instructions to download the [Parmetis-4.3.0 tarball](https://launc
 `cd parmetis-4.0.3`
 
 `# Build: Metis`
+
 `cd metis`
+
 `make config cc=mpiicc                \`
+
             `cxx=mpiicc               \`
+
             `prefix=$PARMETIS_INSTALL |& tee metis-make-config.out`
+
 `make VERBOSE=1                       |& tee metis-make.out`
+
 `make install`
 
+
 `# Build: ParMetis`
+
 `cd ..`
+
 `make config cc=mpiicc                \`
+
             `cxx=mpiicc               \`
+
             `prefix=$PARMETIS_INSTALL |& tee parmetis-make-config.out`
+
 `make VERBOSE=1                       |& tee parmetis-make.out`
+
 `make install`
+
 After a successful install the files libmetis.a libparmetis.a, will be located at $PARMETIS_INSTALL/lib. To reference Metis/Parmetis from a bash script use
 
 `export METIS_PATH=$PARMETIS_INSTALL`
