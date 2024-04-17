@@ -179,7 +179,7 @@ Follow these instructions to download the [Parmetis-4.3.0 tarball](https://launc
 
 `cd metis`
 `make config cc=mpiicc                \`
-            `cxx=mpiicc               \`
+            `CXX=mpiixx               \`
             `prefix=$PARMETIS_INSTALL |& tee metis-make-config.out`
 `make VERBOSE=1                       |& tee metis-make.out`
 `make install`
@@ -188,7 +188,7 @@ Follow these instructions to download the [Parmetis-4.3.0 tarball](https://launc
 
 `cd ..`
 `make config cc=mpiicc                \`
-            `cxx=mpiicc               \`
+            `CXX=mpiixx               \`
             `prefix=$PARMETIS_INSTALL |& tee parmetis-make-config.out`
 `make VERBOSE=1                       |& tee parmetis-make.out`
 `make install`
